@@ -1,0 +1,1066 @@
+{
+  "tracks": {
+    "CBSE / NCERT": [
+      1,
+      12
+    ],
+    "CISCE (ICSE / ISC)": [
+      1,
+      12
+    ],
+    "Karnataka State Board / PUC": [
+      1,
+      12
+    ],
+    "IB PYP": [
+      1,
+      5
+    ],
+    "IB MYP": [
+      6,
+      10
+    ],
+    "IB DP": [
+      11,
+      12
+    ],
+    "Cambridge Primary": [
+      1,
+      6
+    ],
+    "Cambridge Lower Secondary": [
+      7,
+      9
+    ],
+    "Cambridge IGCSE": [
+      9,
+      10
+    ],
+    "Cambridge AS / A Level": [
+      11,
+      12
+    ]
+  },
+  "catalogue": {
+    "1": {
+      "Physics": {
+        "Light and sound": [
+          "Light sources",
+          "Shadows",
+          "Sounds around us"
+        ],
+        "Movement": [
+          "Push and pull",
+          "Moving objects",
+          "Fast and slow"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Materials around us": [
+          "Wood and metal",
+          "Paper and plastic",
+          "Water and air"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Living things": [
+          "Living and non-living",
+          "Plants around us",
+          "Animals around us"
+        ],
+        "My body": [
+          "Body parts",
+          "Sense organs",
+          "Healthy habits"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "2": {
+      "Physics": {
+        "Forces and movement": [
+          "Pushes and pulls",
+          "Rolling and sliding",
+          "Magnets"
+        ],
+        "Light and sound": [
+          "Shadows",
+          "Reflection",
+          "Loud and soft sounds"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Water and materials": [
+          "Uses of water",
+          "Solids and liquids",
+          "Material properties"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Plants": [
+          "Roots and leaves",
+          "Seeds",
+          "Plant needs"
+        ],
+        "Animals": [
+          "Habitats",
+          "Food",
+          "Young animals"
+        ],
+        "Health": [
+          "Food groups",
+          "Teeth",
+          "Hygiene"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "3": {
+      "Physics": {
+        "Light and shadows": [
+          "Sources",
+          "Transparent objects",
+          "Shadow formation"
+        ],
+        "Motion and measurement": [
+          "Length",
+          "Time",
+          "Simple machines"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Materials and mixtures": [
+          "Solids liquids gases",
+          "Mixing and dissolving",
+          "Sorting materials"
+        ],
+        "Water": [
+          "Water cycle",
+          "Evaporation",
+          "Conservation"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Plants and animals": [
+          "Plant parts",
+          "Animal classification",
+          "Food chains"
+        ],
+        "Human body": [
+          "Digestion basics",
+          "Bones and muscles",
+          "Healthy food"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "4": {
+      "Physics": {
+        "Force and work": [
+          "Friction",
+          "Gravity",
+          "Levers and pulleys"
+        ],
+        "Energy": [
+          "Heat",
+          "Light",
+          "Sound",
+          "Electricity basics"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Matter": [
+          "States of matter",
+          "Changes of state",
+          "Solubility"
+        ],
+        "Air and water": [
+          "Air composition",
+          "Water purification",
+          "Pollution"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Plant life": [
+          "Germination",
+          "Photosynthesis basics",
+          "Adaptations"
+        ],
+        "Animal life": [
+          "Habitats",
+          "Life cycles",
+          "Food webs"
+        ],
+        "Human body": [
+          "Teeth",
+          "Digestion",
+          "Breathing"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "5": {
+      "Physics": {
+        "Force and energy": [
+          "Types of forces",
+          "Work and energy",
+          "Simple machines"
+        ],
+        "Earth and space": [
+          "Solar system",
+          "Rotation and revolution",
+          "Moon phases"
+        ],
+        "Electricity": [
+          "Circuits",
+          "Conductors",
+          "Insulators"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Matter and materials": [
+          "Properties",
+          "Physical changes",
+          "Chemical changes"
+        ],
+        "Water and air": [
+          "Separation",
+          "Water cycle",
+          "Air pollution"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Living organisms": [
+          "Reproduction in plants",
+          "Animal adaptations",
+          "Classification"
+        ],
+        "Human systems": [
+          "Skeleton",
+          "Muscles",
+          "Nervous system",
+          "Nutrition"
+        ],
+        "Environment": [
+          "Ecosystems",
+          "Conservation",
+          "Biodiversity"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "6": {
+      "Physics": {
+        "Measurement and motion": [
+          "SI units",
+          "Measuring length",
+          "Types of motion"
+        ],
+        "Light": [
+          "Shadows",
+          "Reflection",
+          "Pinhole camera"
+        ],
+        "Magnets and circuits": [
+          "Magnetic poles",
+          "Compass",
+          "Simple circuits",
+          "Conductors"
+        ],
+        "Temperature": [
+          "Thermometers",
+          "Heat and temperature"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Materials around us": [
+          "Classification",
+          "Properties",
+          "Solubility"
+        ],
+        "Separation of substances": [
+          "Sieving",
+          "Filtration",
+          "Sedimentation",
+          "Evaporation"
+        ],
+        "States of water": [
+          "Melting and freezing",
+          "Water cycle",
+          "Condensation"
+        ],
+        "Natural resources": [
+          "Air",
+          "Water",
+          "Soil"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Diversity in living world": [
+          "Classification",
+          "Habitats",
+          "Adaptations"
+        ],
+        "Food and nutrition": [
+          "Nutrients",
+          "Balanced diet",
+          "Deficiency diseases"
+        ],
+        "Living organisms": [
+          "Characteristics",
+          "Germination",
+          "Life cycles"
+        ],
+        "Plants and body movements": [
+          "Plant parts",
+          "Joints",
+          "Skeleton"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "7": {
+      "Physics": {
+        "Heat": [
+          "Thermometers",
+          "Conduction",
+          "Convection",
+          "Radiation"
+        ],
+        "Motion and time": [
+          "Speed",
+          "Distance-time graphs",
+          "Units"
+        ],
+        "Electric current": [
+          "Circuits",
+          "Heating effect",
+          "Magnetic effect"
+        ],
+        "Light": [
+          "Mirrors",
+          "Lenses",
+          "Images"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Acids bases and salts": [
+          "Indicators",
+          "Neutralisation",
+          "Everyday applications"
+        ],
+        "Physical and chemical changes": [
+          "Rusting",
+          "Crystallisation",
+          "Reversible changes"
+        ],
+        "Materials and water": [
+          "Solutions",
+          "Wastewater treatment",
+          "Conservation"
+        ],
+        "Elements and compounds": [
+          "Atoms basics",
+          "Mixtures",
+          "Chemical symbols"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Nutrition in plants": [
+          "Photosynthesis",
+          "Saprotrophs",
+          "Parasites"
+        ],
+        "Nutrition in animals": [
+          "Digestion",
+          "Ruminants",
+          "Amoeba"
+        ],
+        "Respiration": [
+          "Aerobic and anaerobic",
+          "Breathing",
+          "Gas exchange"
+        ],
+        "Transportation": [
+          "Blood",
+          "Heart",
+          "Xylem and phloem"
+        ],
+        "Reproduction in plants": [
+          "Pollination",
+          "Fertilisation",
+          "Seed dispersal"
+        ],
+        "Forests": [
+          "Food webs",
+          "Decomposers",
+          "Ecosystems"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "8": {
+      "Physics": {
+        "Force and pressure": [
+          "Contact forces",
+          "Pressure in fluids",
+          "Atmospheric pressure"
+        ],
+        "Friction": [
+          "Types",
+          "Factors",
+          "Applications"
+        ],
+        "Sound": [
+          "Vibrations",
+          "Frequency",
+          "Amplitude",
+          "Hearing"
+        ],
+        "Electricity": [
+          "Chemical effects",
+          "Electroplating",
+          "Circuits"
+        ],
+        "Light": [
+          "Laws of reflection",
+          "Human eye",
+          "Multiple images"
+        ],
+        "Natural phenomena": [
+          "Lightning",
+          "Earthquakes",
+          "Safety"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Combustion and flame": [
+          "Ignition temperature",
+          "Fuels",
+          "Flame zones"
+        ],
+        "Coal and petroleum": [
+          "Fossil fuels",
+          "Refining",
+          "Conservation"
+        ],
+        "Metals and non-metals": [
+          "Properties",
+          "Reactivity",
+          "Uses"
+        ],
+        "Synthetic materials": [
+          "Fibres",
+          "Plastics",
+          "Recycling"
+        ],
+        "Matter and reactions": [
+          "Atoms and molecules",
+          "Chemical changes",
+          "Solutions"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Crop production": [
+          "Agricultural practices",
+          "Irrigation",
+          "Storage"
+        ],
+        "Microorganisms": [
+          "Bacteria and fungi",
+          "Fermentation",
+          "Disease",
+          "Preservation"
+        ],
+        "Cell structure": [
+          "Organelles",
+          "Plant and animal cells",
+          "Microscopy"
+        ],
+        "Reproduction in animals": [
+          "Fertilisation",
+          "Development",
+          "Asexual reproduction"
+        ],
+        "Adolescence": [
+          "Hormones",
+          "Puberty",
+          "Health"
+        ],
+        "Conservation": [
+          "Biodiversity",
+          "Deforestation",
+          "Protected areas"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "9": {
+      "Physics": {
+        "Motion": [
+          "Distance and displacement",
+          "Velocity",
+          "Acceleration",
+          "Graphs",
+          "Equations of motion"
+        ],
+        "Force and laws of motion": [
+          "Newton's laws",
+          "Momentum",
+          "Conservation of momentum"
+        ],
+        "Gravitation": [
+          "Universal law",
+          "Free fall",
+          "Mass and weight",
+          "Buoyancy"
+        ],
+        "Work and energy": [
+          "Work",
+          "Kinetic energy",
+          "Potential energy",
+          "Power"
+        ],
+        "Sound": [
+          "Wave properties",
+          "Speed",
+          "Echo",
+          "Ultrasound"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Matter in our surroundings": [
+          "Particle model",
+          "States",
+          "Evaporation",
+          "Latent heat"
+        ],
+        "Is matter around us pure": [
+          "Mixtures",
+          "Solutions",
+          "Colloids",
+          "Suspensions",
+          "Separation"
+        ],
+        "Atoms and molecules": [
+          "Laws of combination",
+          "Formula writing",
+          "Molecular mass",
+          "Mole concept"
+        ],
+        "Structure of the atom": [
+          "Subatomic particles",
+          "Atomic models",
+          "Isotopes",
+          "Valency"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Fundamental unit of life": [
+          "Cell membrane",
+          "Nucleus",
+          "Organelles",
+          "Osmosis"
+        ],
+        "Tissues": [
+          "Plant tissues",
+          "Epithelial tissue",
+          "Connective tissue",
+          "Muscle",
+          "Nervous tissue"
+        ],
+        "Diversity and health": [
+          "Classification",
+          "Disease prevention",
+          "Immunity basics"
+        ],
+        "Improvement in food resources": [
+          "Crop improvement",
+          "Animal husbandry",
+          "Fisheries",
+          "Sustainable agriculture"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "10": {
+      "Physics": {
+        "Light reflection and refraction": [
+          "Spherical mirrors",
+          "Mirror formula",
+          "Refraction",
+          "Lens formula",
+          "Ray diagrams"
+        ],
+        "Human eye and colourful world": [
+          "Accommodation",
+          "Vision defects",
+          "Dispersion",
+          "Scattering"
+        ],
+        "Electricity": [
+          "Ohm's law",
+          "Resistance",
+          "Series and parallel",
+          "Electric power",
+          "Heating effect"
+        ],
+        "Magnetic effects of current": [
+          "Field lines",
+          "Right-hand rule",
+          "Motor principle",
+          "Domestic circuits"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Chemical reactions and equations": [
+          "Balancing",
+          "Reaction types",
+          "Redox",
+          "Corrosion"
+        ],
+        "Acids bases and salts": [
+          "pH",
+          "Indicators",
+          "Neutralisation",
+          "Common salts"
+        ],
+        "Metals and non-metals": [
+          "Reactivity series",
+          "Ionic compounds",
+          "Extraction",
+          "Corrosion"
+        ],
+        "Carbon and its compounds": [
+          "Covalent bonds",
+          "Hydrocarbons",
+          "Functional groups",
+          "Ethanol and ethanoic acid",
+          "Soaps and detergents"
+        ],
+        "Periodic classification": [
+          "Periodic trends",
+          "Groups and periods",
+          "Valency"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Life processes": [
+          "Nutrition",
+          "Respiration",
+          "Transportation",
+          "Excretion"
+        ],
+        "Control and coordination": [
+          "Neurons",
+          "Reflex arc",
+          "Brain",
+          "Plant hormones",
+          "Endocrine system"
+        ],
+        "How organisms reproduce": [
+          "Asexual reproduction",
+          "Sexual reproduction",
+          "Flower reproduction",
+          "Human reproduction"
+        ],
+        "Heredity": [
+          "Mendel's laws",
+          "Monohybrid cross",
+          "Sex determination",
+          "Variation"
+        ],
+        "Our environment": [
+          "Food chains",
+          "Trophic levels",
+          "Ozone",
+          "Waste management"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "11": {
+      "Physics": {
+        "Units and measurements": [
+          "Dimensions",
+          "Errors",
+          "Significant figures"
+        ],
+        "Kinematics": [
+          "Motion in one dimension",
+          "Vectors",
+          "Projectile motion",
+          "Circular motion"
+        ],
+        "Laws of motion": [
+          "Newton's laws",
+          "Friction",
+          "Momentum"
+        ],
+        "Work energy and power": [
+          "Work-energy theorem",
+          "Collisions",
+          "Conservation"
+        ],
+        "Rotational motion": [
+          "Centre of mass",
+          "Torque",
+          "Moment of inertia",
+          "Angular momentum"
+        ],
+        "Gravitation": [
+          "Kepler laws",
+          "Orbital velocity",
+          "Escape velocity"
+        ],
+        "Mechanical properties": [
+          "Elasticity",
+          "Fluid pressure",
+          "Bernoulli principle",
+          "Viscosity"
+        ],
+        "Thermal properties and thermodynamics": [
+          "Expansion",
+          "Calorimetry",
+          "Heat transfer",
+          "Laws of thermodynamics"
+        ],
+        "Kinetic theory": [
+          "Ideal gas",
+          "Equipartition",
+          "RMS speed"
+        ],
+        "Oscillations and waves": [
+          "SHM",
+          "Pendulum",
+          "Wave equation",
+          "Standing waves"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Basic concepts of chemistry": [
+          "Mole concept",
+          "Stoichiometry",
+          "Limiting reagent",
+          "Concentration"
+        ],
+        "Structure of atom": [
+          "Quantum numbers",
+          "Orbitals",
+          "Electronic configuration"
+        ],
+        "Periodicity": [
+          "Atomic radius",
+          "Ionisation enthalpy",
+          "Electronegativity"
+        ],
+        "Chemical bonding": [
+          "VSEPR",
+          "Hybridisation",
+          "Molecular orbital theory",
+          "Hydrogen bonding"
+        ],
+        "Thermodynamics": [
+          "Enthalpy",
+          "Hess law",
+          "Entropy",
+          "Gibbs energy"
+        ],
+        "Equilibrium": [
+          "Kc and Kp",
+          "Le Chatelier principle",
+          "Ionic equilibrium",
+          "Buffers",
+          "Solubility product"
+        ],
+        "Redox reactions": [
+          "Oxidation numbers",
+          "Balancing reactions"
+        ],
+        "Organic chemistry basics": [
+          "IUPAC naming",
+          "Isomerism",
+          "Electronic effects",
+          "Reaction intermediates"
+        ],
+        "Hydrocarbons": [
+          "Alkanes",
+          "Alkenes",
+          "Alkynes",
+          "Aromatic compounds"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Living world and classification": [
+          "Taxonomy",
+          "Five kingdoms",
+          "Viruses"
+        ],
+        "Plant kingdom": [
+          "Algae",
+          "Bryophytes",
+          "Pteridophytes",
+          "Gymnosperms"
+        ],
+        "Animal kingdom": [
+          "Invertebrates",
+          "Chordates",
+          "Classification"
+        ],
+        "Morphology and anatomy of plants": [
+          "Root stem leaf",
+          "Flowers",
+          "Plant tissues"
+        ],
+        "Structural organisation in animals": [
+          "Animal tissues",
+          "Organ systems"
+        ],
+        "Cell and biomolecules": [
+          "Organelles",
+          "Proteins",
+          "Enzymes",
+          "Nucleic acids"
+        ],
+        "Cell cycle and division": [
+          "Mitosis",
+          "Meiosis"
+        ],
+        "Plant physiology": [
+          "Photosynthesis",
+          "Respiration",
+          "Growth regulators",
+          "Transport"
+        ],
+        "Human physiology": [
+          "Breathing",
+          "Circulation",
+          "Excretion",
+          "Locomotion",
+          "Neural control",
+          "Chemical coordination"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    },
+    "12": {
+      "Physics": {
+        "Electrostatics": [
+          "Coulomb law",
+          "Electric field",
+          "Gauss law",
+          "Potential",
+          "Capacitance"
+        ],
+        "Current electricity": [
+          "Drift velocity",
+          "Kirchhoff laws",
+          "Wheatstone bridge",
+          "Cells"
+        ],
+        "Moving charges and magnetism": [
+          "Lorentz force",
+          "Biot-Savart law",
+          "Ampere law",
+          "Galvanometer"
+        ],
+        "Magnetism and matter": [
+          "Magnetic dipole",
+          "Materials",
+          "Earth's magnetism"
+        ],
+        "Electromagnetic induction": [
+          "Faraday law",
+          "Lenz law",
+          "Inductance"
+        ],
+        "Alternating current": [
+          "Phasors",
+          "LCR circuits",
+          "Resonance",
+          "Transformers"
+        ],
+        "Electromagnetic waves": [
+          "Spectrum",
+          "Properties",
+          "Applications"
+        ],
+        "Ray optics": [
+          "Mirrors",
+          "Refraction",
+          "Prism",
+          "Optical instruments"
+        ],
+        "Wave optics": [
+          "Huygens principle",
+          "Interference",
+          "Diffraction"
+        ],
+        "Dual nature": [
+          "Photoelectric effect",
+          "de Broglie wavelength"
+        ],
+        "Atoms and nuclei": [
+          "Bohr model",
+          "Binding energy",
+          "Radioactivity",
+          "Fission and fusion"
+        ],
+        "Semiconductors": [
+          "Energy bands",
+          "PN junction",
+          "Diodes",
+          "Rectifiers"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Chemistry": {
+        "Solutions": [
+          "Concentration units",
+          "Raoult law",
+          "Colligative properties",
+          "van't Hoff factor"
+        ],
+        "Electrochemistry": [
+          "Nernst equation",
+          "Conductance",
+          "Electrolysis",
+          "Batteries"
+        ],
+        "Chemical kinetics": [
+          "Rate laws",
+          "Order",
+          "Integrated equations",
+          "Arrhenius equation"
+        ],
+        "d and f block elements": [
+          "Electronic configuration",
+          "Oxidation states",
+          "Lanthanoid contraction"
+        ],
+        "Coordination compounds": [
+          "Nomenclature",
+          "Isomerism",
+          "Bonding",
+          "Crystal field theory"
+        ],
+        "Haloalkanes and haloarenes": [
+          "SN1 and SN2",
+          "Preparation",
+          "Reactions"
+        ],
+        "Alcohols phenols and ethers": [
+          "Preparation",
+          "Acidity",
+          "Reactions"
+        ],
+        "Aldehydes ketones and carboxylic acids": [
+          "Nucleophilic addition",
+          "Named reactions",
+          "Acidity"
+        ],
+        "Amines": [
+          "Basicity",
+          "Preparation",
+          "Diazonium salts"
+        ],
+        "Biomolecules": [
+          "Carbohydrates",
+          "Proteins",
+          "Vitamins",
+          "Nucleic acids"
+        ],
+        "Other – Enter Your Topic": []
+      },
+      "Biology": {
+        "Sexual reproduction in flowering plants": [
+          "Gametophytes",
+          "Pollination",
+          "Double fertilisation"
+        ],
+        "Human reproduction": [
+          "Gametogenesis",
+          "Menstrual cycle",
+          "Fertilisation",
+          "Pregnancy"
+        ],
+        "Reproductive health": [
+          "Contraception",
+          "STIs",
+          "Assisted reproduction"
+        ],
+        "Inheritance and variation": [
+          "Mendelian genetics",
+          "Linkage",
+          "Pedigrees",
+          "Chromosomal disorders"
+        ],
+        "Molecular basis of inheritance": [
+          "DNA replication",
+          "Transcription",
+          "Translation",
+          "Gene regulation"
+        ],
+        "Evolution": [
+          "Natural selection",
+          "Hardy-Weinberg principle",
+          "Speciation"
+        ],
+        "Human health and disease": [
+          "Immunity",
+          "Infectious diseases",
+          "Cancer"
+        ],
+        "Microbes in human welfare": [
+          "Fermentation",
+          "Antibiotics",
+          "Sewage treatment"
+        ],
+        "Biotechnology": [
+          "Recombinant DNA",
+          "PCR",
+          "Vectors",
+          "Applications"
+        ],
+        "Organisms and populations": [
+          "Adaptations",
+          "Population growth",
+          "Interactions"
+        ],
+        "Ecosystem": [
+          "Productivity",
+          "Energy flow",
+          "Decomposition"
+        ],
+        "Biodiversity and conservation": [
+          "Patterns",
+          "Threats",
+          "In situ and ex situ conservation"
+        ],
+        "Other – Enter Your Topic": []
+      }
+    }
+  }
+}
