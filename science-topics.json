@@ -1062,5 +1062,451 @@
         "Other – Enter Your Topic": []
       }
     }
+  },
+  "overrides": {
+    "CBSE / NCERT": {
+      "6": {
+        "Physics": {
+          "Exploring magnets": [
+            "Poles",
+            "Magnetic materials",
+            "Compass"
+          ],
+          "Length and motion measurement": [
+            "Standard units",
+            "Measuring lengths",
+            "Types of motion"
+          ],
+          "Temperature measurement": [
+            "Thermometers",
+            "Celsius scale",
+            "Body temperature"
+          ],
+          "Beyond Earth": [
+            "Solar system",
+            "Stars and constellations",
+            "Moon"
+          ],
+          "Other – Enter Your Topic": []
+        },
+        "Chemistry": {
+          "Materials around us": [
+            "Properties",
+            "Sorting materials",
+            "Solubility"
+          ],
+          "States of water": [
+            "Melting and freezing",
+            "Evaporation",
+            "Condensation",
+            "Water cycle"
+          ],
+          "Everyday separation methods": [
+            "Handpicking and sieving",
+            "Filtration",
+            "Sedimentation and decantation",
+            "Evaporation"
+          ],
+          "Natural resources": [
+            "Air",
+            "Water",
+            "Soil",
+            "Conservation"
+          ],
+          "Other – Enter Your Topic": []
+        },
+        "Biology": {
+          "Diversity of life": [
+            "Plant classification",
+            "Animal classification",
+            "Habitats"
+          ],
+          "Mindful eating": [
+            "Nutrients",
+            "Balanced diets",
+            "Deficiency diseases"
+          ],
+          "Living creatures": [
+            "Characteristics of life",
+            "Germination",
+            "Life cycles"
+          ],
+          "Scientific exploration": [
+            "Observations",
+            "Questions",
+            "Evidence"
+          ],
+          "Other – Enter Your Topic": []
+        }
+      },
+      "7": {
+        "Physics": {
+          "Electric circuits and components": [
+            "Cells",
+            "Conductors and insulators",
+            "Switches",
+            "Circuit diagrams"
+          ],
+          "Heat transfer in nature": [
+            "Conduction",
+            "Convection",
+            "Radiation"
+          ],
+          "Time and motion": [
+            "Speed",
+            "Time measurement",
+            "Distance-time graphs"
+          ],
+          "Shadows and reflection": [
+            "Light propagation",
+            "Shadows",
+            "Plane mirrors"
+          ],
+          "Earth Moon and Sun": [
+            "Rotation",
+            "Revolution",
+            "Eclipses"
+          ],
+          "Other – Enter Your Topic": []
+        },
+        "Chemistry": {
+          "Acidic basic and neutral substances": [
+            "Indicators",
+            "Neutralisation",
+            "Everyday uses"
+          ],
+          "Metals and non-metals": [
+            "Properties",
+            "Reactions",
+            "Uses"
+          ],
+          "Physical and chemical changes": [
+            "Reversible changes",
+            "Chemical reactions",
+            "Rusting"
+          ],
+          "Other – Enter Your Topic": []
+        },
+        "Biology": {
+          "Adolescence and development": [
+            "Puberty",
+            "Physical changes",
+            "Health and hygiene"
+          ],
+          "Animal life processes": [
+            "Nutrition",
+            "Digestion",
+            "Respiration"
+          ],
+          "Plant life processes": [
+            "Photosynthesis",
+            "Respiration",
+            "Transport"
+          ],
+          "Science and discovery": [
+            "Observations",
+            "Hypotheses",
+            "Evidence"
+          ],
+          "Other – Enter Your Topic": []
+        }
+      },
+      "8": {
+        "Physics": {
+          "Electricity and its effects": [
+            "Heating effect",
+            "Magnetic effect",
+            "Electromagnets"
+          ],
+          "Forces": [
+            "Contact and non-contact forces",
+            "Gravity",
+            "Friction"
+          ],
+          "Pressure and weather": [
+            "Fluid pressure",
+            "Wind",
+            "Storms",
+            "Cyclones"
+          ],
+          "Mirrors and lenses": [
+            "Reflection",
+            "Curved mirrors",
+            "Refraction",
+            "Lenses"
+          ],
+          "Timekeeping and the skies": [
+            "Celestial patterns",
+            "Calendars",
+            "Time"
+          ],
+          "Other – Enter Your Topic": []
+        },
+        "Chemistry": {
+          "Particle model of matter": [
+            "States",
+            "Particle motion",
+            "Diffusion"
+          ],
+          "Elements compounds and mixtures": [
+            "Classification",
+            "Composition",
+            "Properties"
+          ],
+          "Solutes solvents and solutions": [
+            "Dissolution",
+            "Concentration",
+            "Saturated solutions"
+          ],
+          "Other – Enter Your Topic": []
+        },
+        "Biology": {
+          "Microscopic life": [
+            "Microorganisms",
+            "Cells",
+            "Microscopy"
+          ],
+          "Health and disease": [
+            "Pathogens",
+            "Prevention",
+            "Hygiene",
+            "Immunity basics"
+          ],
+          "Nature in harmony": [
+            "Ecosystems",
+            "Interdependence",
+            "Food webs"
+          ],
+          "Earth and life": [
+            "Conditions for life",
+            "Natural systems",
+            "Conservation"
+          ],
+          "Scientific investigation": [
+            "Variables",
+            "Experiments",
+            "Evidence"
+          ],
+          "Other – Enter Your Topic": []
+        }
+      },
+      "9": {
+        "Physics": {
+          "4 · Describing Motion Around Us": [
+            "Distance and displacement",
+            "Speed and velocity",
+            "Acceleration",
+            "Motion graphs",
+            "Equations of motion"
+          ],
+          "6 · How Forces Affect Motion": [
+            "Newton's laws",
+            "Momentum",
+            "Friction",
+            "Gravitation"
+          ],
+          "7 · Work Energy and Simple Machines": [
+            "Work",
+            "Kinetic and potential energy",
+            "Power",
+            "Levers and pulleys",
+            "Mechanical advantage"
+          ],
+          "10 · Sound Waves": [
+            "Vibrations",
+            "Frequency",
+            "Amplitude",
+            "Wave speed",
+            "Echo and applications"
+          ],
+          "Other – Enter Your Topic": []
+        },
+        "Chemistry": {
+          "5 · Exploring Mixtures and their Separation": [
+            "Solutions",
+            "Colloids",
+            "Suspensions",
+            "Filtration",
+            "Distillation and chromatography"
+          ],
+          "8 · Journey Inside the Atom": [
+            "Atomic models",
+            "Electrons protons neutrons",
+            "Electronic configuration",
+            "Isotopes"
+          ],
+          "9 · Atomic Foundations of Matter": [
+            "Elements and compounds",
+            "Atomic and molecular mass",
+            "Valency",
+            "Chemical formulae",
+            "Laws of chemical combination"
+          ],
+          "Other – Enter Your Topic": []
+        },
+        "Biology": {
+          "1 · Scientific Exploration": [
+            "Scientific models",
+            "Observations",
+            "Measurements",
+            "Evidence"
+          ],
+          "2 · Cell and Life": [
+            "Cell membrane",
+            "Organelles",
+            "Plant and animal cells",
+            "Osmosis"
+          ],
+          "3 · Tissues in Action": [
+            "Plant tissues",
+            "Animal tissues",
+            "Structure and function"
+          ],
+          "11 · Reproduction": [
+            "Asexual reproduction",
+            "Sexual reproduction",
+            "Reproduction in plants and animals"
+          ],
+          "12 · Diversity and Classification": [
+            "Classification principles",
+            "Diversity of organisms",
+            "Kingdoms"
+          ],
+          "13 · Earth as a System": [
+            "Earth spheres",
+            "Energy and matter cycles",
+            "Interactions supporting life"
+          ],
+          "Other – Enter Your Topic": []
+        }
+      },
+      "10": {
+        "Physics": {
+          "Light reflection and refraction": [
+            "Spherical mirrors",
+            "Mirror formula",
+            "Refraction",
+            "Lens formula",
+            "Ray diagrams",
+            "Lens power and magnification"
+          ],
+          "Human eye and colourful world": [
+            "Accommodation",
+            "Vision defects",
+            "Dispersion",
+            "Scattering"
+          ],
+          "Electricity": [
+            "Ohm's law",
+            "Resistance",
+            "Series and parallel",
+            "Electric power",
+            "Heating effect"
+          ],
+          "Magnetic effects of current": [
+            "Field lines",
+            "Field around wires and solenoids",
+            "Fleming's left-hand rule",
+            "AC and DC",
+            "Domestic circuits"
+          ],
+          "Motor induction and generator · formative only": [
+            "Electric motor",
+            "Electromagnetic induction",
+            "Electric generator"
+          ],
+          "Other – Enter Your Topic": []
+        },
+        "Chemistry": {
+          "Chemical reactions and equations": [
+            "Balancing",
+            "Reaction types",
+            "Redox",
+            "Corrosion"
+          ],
+          "Acids bases and salts": [
+            "pH",
+            "Indicators",
+            "Neutralisation",
+            "Common salts",
+            "Preparation and uses of common salts"
+          ],
+          "Metals and non-metals": [
+            "Reactivity series",
+            "Ionic compounds",
+            "Extraction",
+            "Corrosion"
+          ],
+          "Carbon and its compounds": [
+            "Covalent bonds",
+            "Hydrocarbons",
+            "Functional groups",
+            "Ethanol and ethanoic acid",
+            "Soaps and detergents"
+          ],
+          "Periodic classification · formative only": [
+            "Periodic trends",
+            "Groups and periods",
+            "Valency",
+            "Döbereiner and Newlands",
+            "Mendeleev's table"
+          ],
+          "Other – Enter Your Topic": []
+        },
+        "Biology": {
+          "Life processes": [
+            "Nutrition",
+            "Respiration",
+            "Transportation",
+            "Excretion"
+          ],
+          "Control and coordination": [
+            "Neurons",
+            "Reflex arc",
+            "Brain",
+            "Plant hormones",
+            "Endocrine system"
+          ],
+          "How organisms reproduce": [
+            "Asexual reproduction",
+            "Sexual reproduction",
+            "Flower reproduction",
+            "Human reproduction",
+            "Reproductive health"
+          ],
+          "Our environment": [
+            "Food chains",
+            "Trophic levels",
+            "Ozone",
+            "Waste management"
+          ],
+          "Evolution · formative only": [
+            "Inherited and acquired traits",
+            "Speciation",
+            "Fossils",
+            "Evolutionary relationships"
+          ],
+          "Heredity · confirm exam scope with school": [
+            "Mendel's laws",
+            "Monohybrid cross",
+            "Sex determination",
+            "Variation"
+          ],
+          "Other – Enter Your Topic": []
+        }
+      }
+    }
+  },
+  "review": {
+    "date": "2026-12-02",
+    "cbse": "Classes 6–9 refreshed against 2026 NCERT textbook chapter lists; Class 10 checked against the official 2026–27 CBSE curriculum. Lesson breakdown is tutor-designed, not an exhaustive official syllabus.",
+    "sources": [
+      "https://cbseacademic.nic.in/curriculum_2027.html",
+      "https://cbseacademic.nic.in/web_material/CurriculumMain27/SecPart1/Science_SecP1_2026-27.pdf",
+      "https://ncert.philoid.app/book/fecu1",
+      "https://ncert.philoid.app/book/gecu1",
+      "https://ncert.philoid.app/book/hecu1",
+      "https://ncert.philoid.app/book/iesc1"
+    ]
   }
 }
