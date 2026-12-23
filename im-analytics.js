@@ -68,7 +68,8 @@
     panel = document.createElement("aside");
     panel.id = "im-analytics-banner";
     panel.setAttribute("aria-label", "Optional website analytics");
-    panel.hidden = choice === "allow" || choice === "decline";
+    // Never interrupt page visits; adults can explicitly opt in from the footer.
+    panel.hidden = true;
     panel.innerHTML = '<p><strong>Optional website analytics</strong></p><p>If you are 18 or older, you may allow Google Analytics to help us understand public website visits and traffic sources. Analytics cookies are optional. We do not track student assessments, account pages or form contents. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google privacy information</a>.</p><div class="im-analytics-actions"><button type="button" id="im-analytics-allow">Allow analytics (18+)</button><button type="button" id="im-analytics-decline">Decline</button></div>';
     document.body.appendChild(panel);
     panel.querySelector("#im-analytics-allow").addEventListener("click", function () {save("allow");});
