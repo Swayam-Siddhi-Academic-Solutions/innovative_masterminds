@@ -124,7 +124,7 @@ export async function handle(req){
   if(!b||typeof b!=='object'||Array.isArray(b))throw new ApiError('Invalid request.');
   if(b.op==='catalog'){
    const [products,settings]=await Promise.all([db('im_paper_products',{active:'eq.true',select:productFields,order:'marks.asc'}),db('im_paper_settings',{id:'eq.true',select:'accepting_orders'})]);
-   return reply({products,acceptingOrders:!!settings[0]?.accepting_orders,ownerEmail:OWNER_EMAIL,whatsapp:'919945525562'});
+   return reply({products,acceptingOrders:!!settings[0]?.accepting_orders,ownerEmail:OWNER_EMAIL,whatsapp:'919036925562'});
   }
   if(b.op==='create')return reply(await create(b));
   if(b.op==='payment')return reply(await payment(b));

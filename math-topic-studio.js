@@ -46,7 +46,7 @@
       `Difficulty: ${difficulty.value}`,
       'Please help me arrange an available class time before I make payment.'
     ];
-    $('math-contact').href = `https://wa.me/${config.whatsapp || '919945525562'}?text=${encodeURIComponent(lines.join('\n'))}`;
+    $('math-contact').href = `https://wa.me/${config.whatsapp || '919036925562'}?text=${encodeURIComponent(lines.join('\n'))}`;
   }
 
   function renderTopics() {
